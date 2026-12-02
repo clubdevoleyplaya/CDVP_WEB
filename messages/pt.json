@@ -52,7 +52,8 @@
     "redirecting": "Redirecionando...",
     "buy": "Comprar",
     "loginToBuy": "Entre para comprar",
-    "addToCart": "Adicionar ao carrinho"
+    "addToCart": "Adicionar ao carrinho",
+    "notForSale": "Esta edição não está mais à venda."
   },
   "Cart": {
     "view": "Ver carrinho",
@@ -210,7 +211,17 @@
     "redirecting": "Redirecionando...",
     "subscribe": "Assinar",
     "loginToSubscribe": "Entre para assinar",
-    "startError": "Não foi possível iniciar a assinatura. Tente novamente."
+    "startError": "Não foi possível iniciar a assinatura. Tente novamente.",
+    "workshops": {
+      "title": "Workshops mensais",
+      "topicsTitle": "Temas do workshop",
+      "locked": "Somente para assinantes",
+      "topics": [
+        "Como jogar com vento",
+        "Como encontrar e se tornar uma boa dupla",
+        "Como me tornar de alto rendimento"
+      ]
+    }
   },
   "Pay": {
     "metaTitle": "Pagar — Club de Voley Playa",
@@ -511,10 +522,20 @@
       "shortDescription": "160 exercícios de vôlei de praia para treinar por conta própria.",
       "longDescription": "Um banco de 160 exercícios de vôlei de praia. Descrição provisória: Juli completa o texto final."
     },
+    "curso-para-entrenadores-1ra-edicion": {
+      "title": "Curso para treinadores — 1ª edição",
+      "shortDescription": "A 1ª edição do curso, para quem participou.",
+      "longDescription": "A 1ª edição do Curso para treinadores/as de vôlei de praia. Disponível apenas para quem participou."
+    },
+    "curso-para-entrenadores-2da-edicion": {
+      "title": "Curso para treinadores — 2ª edição (gravada)",
+      "shortDescription": "A 2ª edição do curso, gravada: assista no seu ritmo, sem aulas ao vivo.",
+      "longDescription": "A 2ª edição do Curso para treinadores/as de vôlei de praia, em formato gravado: 4 encontros com especialistas convidados e Juli Azaad, e entrevistas, para assistir no seu ritmo. É assíncrona: as aulas ao vivo acontecem só na próxima edição, para quem entrar na lista de espera."
+    },
     "curso-para-entrenadores": {
-      "title": "Curso para treinadores: uma vez por ano",
-      "shortDescription": "Acontece uma vez por ano. Entre na lista de espera.",
-      "longDescription": "Formação integral para treinadores/as de vôlei de praia: 6 encontros ao vivo com especialistas convidados e Juli Azaad, 8 cursos completos, exercícios e 12 meses de acesso. Acontece uma única vez por ano e a próxima edição é em agosto de 2027. Entre na lista de espera: os assinantes têm acesso à pré-venda."
+      "title": "Curso para treinadores — próxima edição (agosto de 2027)",
+      "shortDescription": "Acontece uma vez por ano, com aulas ao vivo. Entre na lista de espera.",
+      "longDescription": "A próxima edição do Curso para treinadores/as acontece em agosto de 2027, com 6 encontros ao vivo com especialistas convidados e Juli Azaad. Se você entrar na lista de espera, poderá acessar as aulas ao vivo; os assinantes têm acesso à pré-venda. A edição atual fica gravada (assíncrona), sem aulas ao vivo."
     },
     "campamento-cerrito": {
       "title": "Acampamento Cerrito",

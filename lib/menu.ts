@@ -35,6 +35,7 @@ export const CATEGORY_PAGES = {
   coaches: {
     key: "coaches",
     products: [
+      "curso-para-entrenadores-2da-edicion",
       "curso-para-entrenadores",
       "banco-de-160-ejercicios",
       "planificacion",

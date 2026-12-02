@@ -99,6 +99,14 @@ export function ProductBuyBox({ product }: { product: Product }) {
     );
   }
 
+  if (product.notForSale) {
+    return (
+      <div className="rounded-xl border border-line bg-surface p-6">
+        <p className="text-sm text-ink-soft">{t("notForSale")}</p>
+      </div>
+    );
+  }
+
   return (
     <div className="flex flex-col gap-3 rounded-xl border border-line bg-surface p-6">
       <div className="flex items-baseline gap-2">
