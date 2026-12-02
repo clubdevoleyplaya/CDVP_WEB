@@ -18,6 +18,8 @@ export interface Product {
   waitlist?: boolean;
   // Servicio que sigue por WhatsApp: mensaje con el que la persona le escribe a Juli tras pagar.
   whatsappAfterPurchase?: string;
+  // No se vende ni se lista en el catálogo; solo lo ven quienes ya tienen acceso (p. ej. una edición pasada).
+  notForSale?: boolean;
 }
 
 // Texto, imagen (captura) o ambos; los videos no van aquí.
@@ -373,12 +375,29 @@ export const products: Product[] = [
       "Un banco de 160 ejercicios de voley playa. Descripción provisional: Juli completa el texto final.",
   },
   {
+    slug: "curso-para-entrenadores-1ra-edicion",
+    category: "curso",
+    title: "Curso para entrenadores — 1ra edición",
+    shortDescription: "La 1ra edición del curso, para quienes la hicieron.",
+    longDescription:
+      "La 1ra edición del Curso para entrenadores/as de voley playa. Está disponible solo para quienes participaron.",
+    notForSale: true,
+  },
+  {
+    slug: "curso-para-entrenadores-2da-edicion",
+    category: "curso",
+    title: "Curso para entrenadores — 2da edición (grabada)",
+    shortDescription: "La 2da edición del curso, grabada: la ves a tu ritmo, sin clases en vivo.",
+    longDescription:
+      "La 2da edición del Curso para entrenadores/as de voley playa, en formato grabado: 4 encuentros con especialistas invitados y Juli Azaad, y entrevistas, para ver a tu ritmo. Es asincrónica: las clases en vivo se hacen solo en la próxima edición, para quienes se anotan en su lista de espera.",
+  },
+  {
     slug: "curso-para-entrenadores",
     category: "curso",
-    title: "Curso para entrenadores: una vez al año",
-    shortDescription: "Se hace una sola vez al año. Anotate en la lista de espera.",
+    title: "Curso para entrenadores — próxima edición (agosto 2027)",
+    shortDescription: "Se hace una vez al año, con clases en vivo. Anotate en la lista de espera.",
     longDescription:
-      "Formación integral para entrenadores/as de voley playa: 6 encuentros en vivo con especialistas invitados y con Juli Azaad, 8 cursos completos, ejercicios y 12 meses de acceso. Se realiza una sola vez al año y la próxima edición es en agosto de 2027. Anotate en la lista de espera: los suscriptores acceden a la preventa.",
+      "La próxima edición del Curso para entrenadores/as se hace en agosto de 2027, con 6 encuentros en vivo con especialistas invitados y con Juli Azaad. Si te anotás en la lista de espera, vas a poder acceder a las clases en vivo; los suscriptores acceden a la preventa. La edición actual queda grabada (asincrónica), sin clases en vivo.",
     waitlist: true,
   },
   {
@@ -396,5 +415,5 @@ export function getProductBySlug(slug: string): Product | undefined {
 }
 
 export function getProductsByCategory(category: Category): Product[] {
-  return products.filter((p) => p.category === category);
+  return products.filter((p) => p.category === category && !p.notForSale);
 }

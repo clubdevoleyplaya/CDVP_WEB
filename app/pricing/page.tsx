@@ -53,7 +53,7 @@ export default async function PricingPage() {
       </div>
 
       {ORDER.map((category) => {
-        const items = products.filter((p) => p.category === category);
+        const items = products.filter((p) => p.category === category && !p.notForSale);
         if (items.length === 0) return null;
         return (
           <div key={category} className="mt-8">

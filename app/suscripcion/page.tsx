@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { Lock } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 import { Button } from "@/components/ui/button";
@@ -81,6 +82,21 @@ export default function SuscripcionPage() {
           <Skeleton className="h-8 w-40" />
         </div>
       )}
+
+      <div className="mt-8 rounded-xl border border-line bg-card-bg p-5 text-left">
+        <h2 className="font-display text-sm font-bold uppercase">{t("workshops.topicsTitle")}</h2>
+        <ul className="mt-3 flex flex-col gap-2 text-sm text-ink-soft">
+          {(t.raw("workshops.topics") as string[]).map((topic) => (
+            <li key={topic} className="flex items-center gap-2">
+              <Lock className="size-4 shrink-0 text-blue" aria-hidden />
+              <span>{topic}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-xs font-bold uppercase tracking-wide text-blue">
+          {t("workshops.locked")}
+        </p>
+      </div>
 
       {isSubscriber ? (
         <p className="mt-8 w-fit mx-auto rounded-lg bg-green/20 px-4 py-2 font-display text-sm font-bold">
