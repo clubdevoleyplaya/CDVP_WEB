@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
+import { User } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { LanguageSelector } from "@/components/language-selector";
 import { CurrencySwitch } from "@/components/currency-switch";
@@ -45,6 +46,18 @@ export function Header() {
         <LanguageSelector />
         <ThemeToggle />
         <CartDrawer />
+        {session ? (
+          <Link prefetch={false} href="/perfil" aria-label={displayName ?? t("login")} className="shrink-0 md:hidden">
+            <Avatar>
+              {me?.avatarUrl ? <AvatarImage src={me.avatarUrl} alt="" /> : null}
+              <AvatarFallback>{initial}</AvatarFallback>
+            </Avatar>
+          </Link>
+        ) : (
+          <Link prefetch={false} href={loginHref(pathname)} aria-label={t("login")} className="inline-flex size-8 shrink-0 items-center justify-center rounded-full border border-ink md:hidden">
+            <User className="size-4" />
+          </Link>
+        )}
         {session ? (
           <Link prefetch={false}
             href="/perfil"
