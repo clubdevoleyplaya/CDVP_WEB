@@ -12,8 +12,7 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@/components/ui/drawer";
-import { Button, buttonVariants } from "@/components/ui/button";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Button } from "@/components/ui/button";
 import { MENU_ITEMS } from "@/lib/menu";
 import { useAppState } from "@/context/app-state";
 
@@ -22,9 +21,7 @@ export function NavDrawer() {
   const tm = useTranslations("Menu");
   const th = useTranslations("Header");
   const [open, setOpen] = useState(false);
-  const { session, me, signOut } = useAppState();
-  const displayName = me?.nickname || session?.user.email;
-  const initial = (displayName ?? "?").charAt(0).toUpperCase();
+  const { session, signOut } = useAppState();
 
   return (
     <Drawer open={open} onOpenChange={setOpen} swipeDirection="left">
@@ -64,23 +61,6 @@ export function NavDrawer() {
         <div className="mt-4 flex flex-col gap-2 border-t border-border p-4">
           {session ? (
             <>
-              <DrawerClose
-                nativeButton={false}
-                render={
-                  <Link
-                    href="/perfil"
-                    className="flex items-center gap-2 rounded-lg border border-ink px-3 py-2 font-display text-base font-bold uppercase tracking-wide"
-                  >
-                    <Avatar size="sm">
-                      {me?.avatarUrl ? (
-                        <AvatarImage src={me.avatarUrl} alt="" />
-                      ) : null}
-                      <AvatarFallback>{initial}</AvatarFallback>
-                    </Avatar>
-                    {displayName}
-                  </Link>
-                }
-              />
               <Button
                 type="button"
                 variant="outline"
@@ -95,20 +75,6 @@ export function NavDrawer() {
             </>
           ) : (
             <>
-              <DrawerClose
-                nativeButton={false}
-                render={
-                  <Link
-                    href="/login"
-                    className={buttonVariants({
-                      variant: "outline",
-                      className: "font-display text-base font-bold tracking-wide uppercase",
-                    })}
-                  >
-                    {th("login")}
-                  </Link>
-                }
-              />
               <DrawerClose
                 nativeButton={false}
                 render={
