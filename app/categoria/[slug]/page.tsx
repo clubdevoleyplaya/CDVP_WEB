@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
@@ -86,7 +87,17 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         <>
           <ul className="mx-auto mt-8 grid max-w-xl gap-5">
             {CUSTOM_SERVICES.map((service) => (
-              <li key={service} className="rounded-xl border border-line bg-card-bg p-6 text-center">
+              <li key={service} className="overflow-hidden rounded-xl border border-line bg-card-bg text-center">
+                <div className="relative aspect-video w-full">
+                  <Image
+                    src="/images/services/entrenamiento-fisico-personalizado.png"
+                    alt={tc(`services.${service}.title`)}
+                    fill
+                    sizes="(min-width: 640px) 36rem, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-6">
                 <h2 className="font-display text-lg font-bold uppercase">
                   {tc(`services.${service}.title`)}
                 </h2>
@@ -99,6 +110,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
                 >
                   {tc(`services.${service}.cta`)}
                 </a>
+                </div>
               </li>
             ))}
           </ul>

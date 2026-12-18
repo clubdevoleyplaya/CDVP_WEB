@@ -340,6 +340,7 @@ export const products: Product[] = [
   },
   {
     slug: "todos-los-cursos",
+    image: "/images/products/todos-los-cursos.png",
     category: "combo",
     title: "Todos los cursos",
     shortDescription: "Los 8 cursos técnicos del club en un solo pack, con descuento por volumen.",
@@ -385,6 +386,7 @@ export const products: Product[] = [
   },
   {
     slug: "curso-para-entrenadores-2da-edicion",
+    image: "/images/products/curso-para-entrenadores-2da-edicion.png",
     category: "curso",
     title: "Curso para entrenadores — 2da edición (grabada)",
     shortDescription: "La 2da edición del curso, grabada: la ves a tu ritmo, sin clases en vivo.",
@@ -393,6 +395,7 @@ export const products: Product[] = [
   },
   {
     slug: "curso-para-entrenadores",
+    image: "/images/products/curso-para-entrenadores.png",
     category: "curso",
     title: "Curso para entrenadores — próxima edición (agosto 2027)",
     shortDescription: "Se hace una vez al año, con clases en vivo. Anotate en la lista de espera.",
@@ -402,6 +405,7 @@ export const products: Product[] = [
   },
   {
     slug: "campamento-cerrito",
+    image: "/images/products/campamento-cerrito.png",
     category: "evento",
     title: "Campamento Cerrito",
     shortDescription: "Campamento presencial anual de voley playa.",
