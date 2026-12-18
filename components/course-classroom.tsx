@@ -9,6 +9,7 @@ import { Check, ChevronLeft, ChevronRight, Play, PartyPopper } from "lucide-reac
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
+import { LessonQuiz } from "@/components/lesson-quiz";
 import { VideoPlayer } from "@/components/video-player";
 import { useAppState } from "@/context/app-state";
 import type { VideoProvider } from "@/lib/video-link";
@@ -200,6 +201,7 @@ function Viewer({ slug, lessons, description, email }: { slug: string; lessons: 
             {last ? t("finish") : t("next")} <ChevronRight className="size-4" />
           </Button>
         </div>
+        <LessonQuiz key={lesson.video_id} slug={slug} videoId={lesson.video_id} />
         <section>
           <h2 className="font-display text-sm font-bold uppercase tracking-wide">{t("description")}</h2>
           <p className="mt-2 max-w-[65ch] text-sm text-ink-soft">{description}</p>

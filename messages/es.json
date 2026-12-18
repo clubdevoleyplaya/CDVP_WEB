@@ -299,7 +299,16 @@
     "item": "Testimonio {index} de {total}"
   },
   "Quiz": {
-    "saveError": "No se pudo guardar tu respuesta. Probá de nuevo."
+    "saveError": "No se pudo guardar tu respuesta. Probá de nuevo.",
+    "title": "Preguntas de esta clase",
+    "answer": "Responder",
+    "true": "Verdadero",
+    "false": "Falso",
+    "right": "¡Correcto!",
+    "wrong": "Incorrecto: era {answer}",
+    "wrongChoice": "Incorrecto. La opción correcta está marcada en verde.",
+    "sent": "Respuesta enviada.",
+    "examPending": "Examen: respondiste {done} de {total}. Verás el resultado al responder todas."
   },
   "Clause": {
     "s1": {

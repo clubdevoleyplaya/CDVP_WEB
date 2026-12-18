@@ -299,7 +299,16 @@
     "item": "Depoimento {index} de {total}"
   },
   "Quiz": {
-    "saveError": "Não foi possível salvar sua resposta. Tente novamente."
+    "saveError": "Não foi possível salvar sua resposta. Tente novamente.",
+    "title": "Perguntas desta aula",
+    "answer": "Responder",
+    "true": "Verdadeiro",
+    "false": "Falso",
+    "right": "Correto!",
+    "wrong": "Incorreto: era {answer}",
+    "wrongChoice": "Incorreto. A opção correta está marcada em verde.",
+    "sent": "Resposta enviada.",
+    "examPending": "Exame: você respondeu {done} de {total}. Verá o resultado ao responder todas."
   },
   "Clause": {
     "s1": {

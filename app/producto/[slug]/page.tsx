@@ -8,7 +8,6 @@ import { ProductBuyBox } from "@/components/product-buy-box";
 import { WaitlistForm } from "@/components/waitlist-form";
 import { ProductCard } from "@/components/product-card";
 import { VideoPlayer } from "@/components/video-player";
-import { QuizSection } from "@/components/quiz-section";
 import { getLocalizeProduct } from "@/lib/localize-product-server";
 import {
   CATEGORY_TO_ROUTE,
@@ -75,8 +74,6 @@ export default async function ProductPage({
       </div>
 
       {product.category === "curso" && <CoursePreview product={product} />}
-
-      <QuizSection slug={product.slug} category={product.category} />
 
       {related.length > 0 && (
         <div className="mt-16">

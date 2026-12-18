@@ -299,7 +299,16 @@
     "item": "Testimonial {index} of {total}"
   },
   "Quiz": {
-    "saveError": "We couldn't save your answer. Please try again."
+    "saveError": "We couldn't save your answer. Please try again.",
+    "title": "Questions for this lesson",
+    "answer": "Answer",
+    "true": "True",
+    "false": "False",
+    "right": "Correct!",
+    "wrong": "Incorrect: it was {answer}",
+    "wrongChoice": "Incorrect. The correct option is marked in green.",
+    "sent": "Answer sent.",
+    "examPending": "Exam: you answered {done} of {total}. You will see the result once you answer them all."
   },
   "Clause": {
     "s1": {
